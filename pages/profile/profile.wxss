@@ -1,0 +1,78 @@
+/* pages/profile/profile.wxss */
+.userinfo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.userinfo-avatar {
+  width: 128rpx;
+  height: 128rpx;
+  margin: 20rpx;
+  border-radius: 50%;
+}
+
+.userinfo-nickname {
+  color: #aaa;
+}
+
+.usermotto {
+  margin-top: 100px;
+}
+
+.info-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding: 0 30px;
+  box-sizing: border-box;
+  margin-top: 40px;
+}
+
+.info-title {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.edit-btn {
+  font-size: 14px;
+  color: #4e54c8;
+  background-color: transparent;
+  padding: 0;
+  margin: 0;
+  line-height: normal;
+}
+
+.info-list {
+  margin-top: 10px;
+  width: 100%;
+  padding: 0 20px;
+  box-sizing: border-box;
+}
+
+.info-input {
+  text-align: right;
+  color: #888;
+}
+.save-btn {
+  margin-top: 30px;
+  width: 80%;
+  background-color: #4e54c8;
+  color: white;
+}
+
+.info-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 10px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.info-label {
+  color: #333;
+}
+
+.info-value {
+  color: #888;
+}

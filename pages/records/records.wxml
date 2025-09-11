@@ -1,0 +1,83 @@
+<!--pages/records/records.wxml-->
+<view class="container">
+  <!-- 每月收支总览 -->
+  <view class="card">
+    <view class="card-header">每月收支总览</view>
+    <view class="overview-content">
+      <view class="overview-item">
+        <text class="overview-label">总收入</text>
+        <text class="overview-value income">{{monthlyOverview.income}}</text>
+      </view>
+      <view class="overview-item">
+        <text class="overview-label">总支出</text>
+        <text class="overview-value expense">{{monthlyOverview.expense}}</text>
+      </view>
+      <view class="overview-item">
+        <text class="overview-label">结余</text>
+        <text class="overview-value">{{monthlyOverview.balance}}</text>
+      </view>
+    </view>
+  </view>
+
+  <!-- 信用卡与分期 -->
+  <view class="card">
+    <view class="card-header">信用卡与分期</view>
+    <block wx:for="{{creditCards}}" wx:key="id">
+      <view class="list-item">
+        <view class="item-row">
+          <text class="item-label">{{item.bank}} ({{item.number}})</text>
+          <text class="item-value bold expense">待还: {{item.repayment}}</text>
+        </view>
+        <view class="item-row sub-info">
+          <text>账单日: {{item.statementDate}}</text>
+          <text>还款日: {{item.dueDate}}</text>
+        </view>
+      </view>
+    </block>
+  </view>
+
+  <!-- 工资收入 -->
+  <view class="card">
+    <view class="card-header">工资收入</view>
+    <view class="list-item">
+      <view class="item-row">
+        <text class="item-label">基本工资</text>
+        <text class="item-value">{{salary.base}}</text>
+      </view>
+    </view>
+    <view class="list-item">
+      <view class="item-row">
+        <text class="item-label">奖金</text>
+        <text class="item-value">{{salary.bonus}}</text>
+      </view>
+    </view>
+    <view class="list-item">
+      <view class="item-row">
+        <text class="item-label">扣除项</text>
+        <text class="item-value">{{salary.deductions}}</text>
+      </view>
+    </view>
+    <view class="list-item total">
+      <view class="item-row">
+        <text class="item-label">合计</text>
+        <text class="item-value bold income">{{salary.total}}</text>
+      </view>
+    </view>
+  </view>
+
+  <!-- 还款信息 -->
+  <view class="card">
+    <view class="card-header">还款信息</view>
+    <block wx:for="{{repayments}}" wx:key="id">
+      <view class="list-item">
+        <view class="item-row">
+          <text class="item-label">{{item.name}}</text>
+          <text class="item-value expense">{{item.amount}}</text>
+        </view>
+        <view class="item-row sub-info">
+          <text>还款日: {{item.dueDate}}</text>
+        </view>
+      </view>
+    </block>
+  </view>
+</view>
