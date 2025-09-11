@@ -20,11 +20,46 @@
   margin-top: 100px;
 }
 
-.info-list {
+.info-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding: 0 30px;
+  box-sizing: border-box;
   margin-top: 40px;
+}
+
+.info-title {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.edit-btn {
+  font-size: 14px;
+  color: #4e54c8;
+  background-color: transparent;
+  padding: 0;
+  margin: 0;
+  line-height: normal;
+}
+
+.info-list {
+  margin-top: 10px;
   width: 100%;
   padding: 0 20px;
   box-sizing: border-box;
+}
+
+.info-input {
+  text-align: right;
+  color: #888;
+}
+.save-btn {
+  margin-top: 30px;
+  width: 80%;
+  background-color: #4e54c8;
+  color: white;
 }
 
 .info-item {

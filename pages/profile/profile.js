@@ -4,10 +4,15 @@ Page({
     userInfo: {},
     hasUserInfo: false,
     canIUse: wx.canIUse('button.open-type.getUserInfo'),
-    // 新增的个人信息
+    // 个人信息
     name: '张三',
     phone: '138****8888',
-    email: 'zhangsan@example.com'
+    email: 'zhangsan@example.com',
+    // 编辑状态
+    isEditing: false,
+    tempName: '',
+    tempPhone: '',
+    tempEmail: ''
   },
   onLoad: function () {
     if (getApp().globalData.userInfo) {
@@ -37,6 +42,41 @@ Page({
       })
     }
   },
+
+  toggleEdit: function() {
+    this.setData({
+      isEditing: !this.data.isEditing,
+      // 进入编辑状态时，将当前信息存入临时变量
+      tempName: this.data.name,
+      tempPhone: this.data.phone,
+      tempEmail: this.data.email
+    });
+  },
+
+  onNameInput: function(e) {
+    this.setData({ tempName: e.detail.value });
+  },
+
+  onPhoneInput: function(e) {
+    this.setData({ tempPhone: e.detail.value });
+  },
+
+  onEmailInput: function(e) {
+    this.setData({ tempEmail: e.detail.value });
+  },
+
+  saveInfo: function() {
+    this.setData({
+      name: this.data.tempName,
+      phone: this.data.tempPhone,
+      email: this.data.tempEmail,
+      isEditing: false
+    });
+    wx.showToast({
+      title: '保存成功',
+    });
+  },
+
   getUserInfo: function(e) {
     getApp().globalData.userInfo = e.detail.userInfo
     this.setData({
