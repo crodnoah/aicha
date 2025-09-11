@@ -1,0 +1,4 @@
+<!--pages/wallet/wallet.wxml-->
+<view>
+  <text>钱包页面</text>
+</view>

@@ -1,0 +1,4 @@
+<!--pages/records/records.wxml-->
+<view>
+  <text>财务记录页面</text>
+</view>

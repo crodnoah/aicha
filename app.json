@@ -1,0 +1,31 @@
+{
+  "pages": [
+    "pages/profile/profile",
+    "pages/wallet/wallet",
+    "pages/records/records"
+  ],
+  "window": {
+    "backgroundTextStyle": "light",
+    "navigationBarBackgroundColor": "#fff",
+    "navigationBarTitleText": "个人财务管理",
+    "navigationBarTextStyle": "black"
+  },
+  "tabBar": {
+    "list": [
+      {
+        "pagePath": "pages/profile/profile",
+        "text": "我的"
+      },
+      {
+        "pagePath": "pages/wallet/wallet",
+        "text": "钱包"
+      },
+      {
+        "pagePath": "pages/records/records",
+        "text": "财务记录"
+      }
+    ]
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}
